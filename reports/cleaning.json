@@ -1,0 +1,18 @@
+{
+  "Paris": {
+    "raw_rows": 77149,
+    "duplicates": 0,
+    "price_missing": 33612,
+    "price_outside_scope": 1548,
+    "invalid_capacity": 0,
+    "clean_rows": 41989
+  },
+  "Lyon": {
+    "raw_rows": 9201,
+    "duplicates": 0,
+    "price_missing": 4132,
+    "price_outside_scope": 12,
+    "invalid_capacity": 0,
+    "clean_rows": 5057
+  }
+}
