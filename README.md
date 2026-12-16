@@ -1,7 +1,10 @@
 <<<<<<< HEAD
+
 # Nuit juste — Projet IA/ML : estimation du prix d'une nuit Airbnb
 
 **École : IPSSI · Projet Machine Learning**
+
+
 **Membres : Celia Merabet , **Abderrahmane Karim RAKEM****
 
 Application Streamlit utilisant un vrai modèle de régression entraîné sur des annonces réelles de Paris et de Lyon. Projet pédagogique indépendant d'Airbnb.
@@ -143,6 +146,14 @@ git push -u origin main
 ```
 
 Remplacer VOTRE-COMPTE par le vrai pseudo. Partager le lien du dépôt et le lien du recording. Un seul membre dépose les livrables. Regarder la vidéo complète avant envoi et vérifier l'accès public au repo et les permissions du lien vidéo.
-=======
+======================================================================================================================================================================================================================================================
+
 # airbnb-price-predictor
+
 >>>>>>> 48dbf24b4009113ccb4f4808dcfd96f1aebf1c6e
+>>>>>>>
+>>>>>>
+>>>>>
+>>>>
+>>>
+>>
