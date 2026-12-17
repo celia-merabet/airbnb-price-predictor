@@ -1,18 +1,182 @@
 {
-  "Paris": {
-    "raw_rows": 77149,
+  "Bordeaux / 2025-12-22": {
+    "raw_rows": 12180,
     "duplicates": 0,
-    "price_missing": 33612,
-    "price_outside_scope": 1548,
+    "price_missing": 12180,
+    "price_outside_scope": 0,
     "invalid_capacity": 0,
-    "clean_rows": 41989
+    "clean_rows": 0,
+    "price_definition": "search_result_legacy"
   },
-  "Lyon": {
+  "Bordeaux / 2026-03-25": {
+    "raw_rows": 6822,
+    "duplicates": 0,
+    "price_missing": 268,
+    "price_outside_scope": 18,
+    "invalid_capacity": 0,
+    "clean_rows": 6536,
+    "price_definition": "next_stay_with_fees"
+  },
+  "Bordeaux / 2026-06-22": {
+    "raw_rows": 12217,
+    "duplicates": 0,
+    "price_missing": 3804,
+    "price_outside_scope": 123,
+    "invalid_capacity": 0,
+    "clean_rows": 8290,
+    "price_definition": "next_stay_with_fees"
+  },
+  "Bordeaux / 2026-09-17": {
+    "raw_rows": 12063,
+    "duplicates": 0,
+    "price_missing": 4341,
+    "price_outside_scope": 39,
+    "invalid_capacity": 0,
+    "clean_rows": 7683,
+    "price_definition": "next_stay_with_fees"
+  },
+  "Bordeaux / 2026-12-03": {
+    "raw_rows": 11552,
+    "duplicates": 0,
+    "price_missing": 4056,
+    "price_outside_scope": 39,
+    "invalid_capacity": 0,
+    "clean_rows": 7457,
+    "price_definition": "next_stay_with_fees"
+  },
+  "Lyon / 2025-12-22": {
+    "raw_rows": 9800,
+    "duplicates": 0,
+    "price_missing": 9800,
+    "price_outside_scope": 0,
+    "invalid_capacity": 0,
+    "clean_rows": 0,
+    "price_definition": "search_result_legacy"
+  },
+  "Lyon / 2026-03-25": {
+    "raw_rows": 4403,
+    "duplicates": 0,
+    "price_missing": 173,
+    "price_outside_scope": 11,
+    "invalid_capacity": 0,
+    "clean_rows": 4219,
+    "price_definition": "next_stay_with_fees"
+  },
+  "Lyon / 2026-06-22": {
+    "raw_rows": 9317,
+    "duplicates": 0,
+    "price_missing": 3890,
+    "price_outside_scope": 50,
+    "invalid_capacity": 0,
+    "clean_rows": 5377,
+    "price_definition": "next_stay_with_fees"
+  },
+  "Lyon / 2026-09-17": {
     "raw_rows": 9201,
     "duplicates": 0,
     "price_missing": 4132,
     "price_outside_scope": 12,
     "invalid_capacity": 0,
-    "clean_rows": 5057
+    "clean_rows": 5057,
+    "price_definition": "next_stay_with_fees"
+  },
+  "Lyon / 2026-12-03": {
+    "raw_rows": 8934,
+    "duplicates": 0,
+    "price_missing": 3746,
+    "price_outside_scope": 15,
+    "invalid_capacity": 1,
+    "clean_rows": 5172,
+    "price_definition": "next_stay_with_fees"
+  },
+  "Paris / 2025-12-13": {
+    "raw_rows": 82045,
+    "duplicates": 0,
+    "price_missing": 82045,
+    "price_outside_scope": 0,
+    "invalid_capacity": 0,
+    "clean_rows": 0,
+    "price_definition": "search_result_legacy"
+  },
+  "Paris / 2026-03-21": {
+    "raw_rows": 38075,
+    "duplicates": 0,
+    "price_missing": 2127,
+    "price_outside_scope": 1231,
+    "invalid_capacity": 0,
+    "clean_rows": 34717,
+    "price_definition": "next_stay_with_fees"
+  },
+  "Paris / 2026-06-16": {
+    "raw_rows": 77679,
+    "duplicates": 0,
+    "price_missing": 29277,
+    "price_outside_scope": 2010,
+    "invalid_capacity": 0,
+    "clean_rows": 46392,
+    "price_definition": "next_stay_with_fees"
+  },
+  "Paris / 2026-09-16": {
+    "raw_rows": 77149,
+    "duplicates": 0,
+    "price_missing": 33612,
+    "price_outside_scope": 1548,
+    "invalid_capacity": 0,
+    "clean_rows": 41989,
+    "price_definition": "next_stay_with_fees"
+  },
+  "Paris / 2026-12-02": {
+    "raw_rows": 74127,
+    "duplicates": 0,
+    "price_missing": 29854,
+    "price_outside_scope": 1058,
+    "invalid_capacity": 5,
+    "clean_rows": 43210,
+    "price_definition": "next_stay_with_fees"
+  },
+  "Pays Basque / 2025-12-25": {
+    "raw_rows": 11311,
+    "duplicates": 0,
+    "price_missing": 11311,
+    "price_outside_scope": 0,
+    "invalid_capacity": 0,
+    "clean_rows": 0,
+    "price_definition": "search_result_legacy"
+  },
+  "Pays Basque / 2026-03-26": {
+    "raw_rows": 11519,
+    "duplicates": 0,
+    "price_missing": 2607,
+    "price_outside_scope": 205,
+    "invalid_capacity": 0,
+    "clean_rows": 8707,
+    "price_definition": "next_stay_with_fees"
+  },
+  "Pays Basque / 2026-06-23": {
+    "raw_rows": 12081,
+    "duplicates": 0,
+    "price_missing": 2481,
+    "price_outside_scope": 247,
+    "invalid_capacity": 0,
+    "clean_rows": 9353,
+    "price_definition": "next_stay_with_fees"
+  },
+  "Pays Basque / 2026-09-19": {
+    "raw_rows": 11785,
+    "duplicates": 0,
+    "price_missing": 3427,
+    "price_outside_scope": 118,
+    "invalid_capacity": 0,
+    "clean_rows": 8240,
+    "price_definition": "next_stay_with_fees"
+  },
+  "Pays Basque / 2026-12-04": {
+    "raw_rows": 11135,
+    "duplicates": 0,
+    "price_missing": 3294,
+    "price_outside_scope": 122,
+    "invalid_capacity": 0,
+    "clean_rows": 7719,
+    "price_definition": "next_stay_with_fees"
   }
 }

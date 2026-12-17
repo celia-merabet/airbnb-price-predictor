@@ -16,11 +16,15 @@ def test_clean_data_and_split():
     assert not set(tr.index)&set(va.index)
     assert not set(va.index)&set(te.index)
     assert len(tr)+len(va)+len(te)==len(data)
+    assert not set(tr.listing_group)&set(te.listing_group)
+    assert not set(tr.listing_group)&set(va.listing_group)
+    assert not set(va.listing_group)&set(te.listing_group)
+    assert set(data.city)=={"Paris","Lyon","Bordeaux","Pays Basque"}
 
 def test_predict_new_listing():
     data=load_clean()
     bundle=load_model()
-    for city in ["Paris","Lyon"]:
+    for city in ["Paris","Lyon","Bordeaux","Pays Basque"]:
         x=data.loc[data.city==city,FEATURES].iloc[0].to_dict()
         x.update(number_of_reviews=0,review_scores_rating=np.nan)
         price=predict_price(bundle,x)
@@ -31,7 +35,7 @@ def test_streamlit_app():
     from src.preprocessing import ROOT
     app=AppTest.from_file(str(ROOT/"app/app.py"), default_timeout=30).run()
     assert not app.exception
-    for city in ["Paris","Lyon"]:
+    for city in ["Paris","Lyon","Bordeaux","Pays Basque"]:
         app.selectbox[0].set_value(city).run()
         app.button[0].click().run()
         assert not app.exception

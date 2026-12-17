@@ -1,0 +1,122 @@
+[
+  {
+    "city": "Bordeaux",
+    "slug": "bordeaux",
+    "date": "2025-12-22",
+    "url": "https://data.insideairbnb.com/france/nouvelle-aquitaine/bordeaux/2025-12-22/data/listings.csv.gz"
+  },
+  {
+    "city": "Bordeaux",
+    "slug": "bordeaux",
+    "date": "2026-03-25",
+    "url": "https://data.insideairbnb.com/france/nouvelle-aquitaine/bordeaux/2026-03-25/data/listings.csv.gz"
+  },
+  {
+    "city": "Bordeaux",
+    "slug": "bordeaux",
+    "date": "2026-06-22",
+    "url": "https://data.insideairbnb.com/france/nouvelle-aquitaine/bordeaux/2026-06-22/data/listings.csv.gz"
+  },
+  {
+    "city": "Bordeaux",
+    "slug": "bordeaux",
+    "date": "2026-09-17",
+    "url": "https://data.insideairbnb.com/france/nouvelle-aquitaine/bordeaux/2026-09-17/data/listings.csv.gz"
+  },
+  {
+    "city": "Bordeaux",
+    "slug": "bordeaux",
+    "date": "2026-12-03",
+    "url": "https://data.insideairbnb.com/france/nouvelle-aquitaine/bordeaux/2026-12-03/data/listings.csv.gz"
+  },
+  {
+    "city": "Lyon",
+    "slug": "lyon",
+    "date": "2025-12-22",
+    "url": "https://data.insideairbnb.com/france/auvergne-rhone-alpes/lyon/2025-12-22/data/listings.csv.gz"
+  },
+  {
+    "city": "Lyon",
+    "slug": "lyon",
+    "date": "2026-03-25",
+    "url": "https://data.insideairbnb.com/france/auvergne-rhone-alpes/lyon/2026-03-25/data/listings.csv.gz"
+  },
+  {
+    "city": "Lyon",
+    "slug": "lyon",
+    "date": "2026-06-22",
+    "url": "https://data.insideairbnb.com/france/auvergne-rhone-alpes/lyon/2026-06-22/data/listings.csv.gz"
+  },
+  {
+    "city": "Lyon",
+    "slug": "lyon",
+    "date": "2026-09-17",
+    "url": "https://data.insideairbnb.com/france/auvergne-rhone-alpes/lyon/2026-09-17/data/listings.csv.gz"
+  },
+  {
+    "city": "Lyon",
+    "slug": "lyon",
+    "date": "2026-12-03",
+    "url": "https://data.insideairbnb.com/france/auvergne-rhone-alpes/lyon/2026-12-03/data/listings.csv.gz"
+  },
+  {
+    "city": "Paris",
+    "slug": "paris",
+    "date": "2025-12-13",
+    "url": "https://data.insideairbnb.com/france/ile-de-france/paris/2025-12-13/data/listings.csv.gz"
+  },
+  {
+    "city": "Paris",
+    "slug": "paris",
+    "date": "2026-03-21",
+    "url": "https://data.insideairbnb.com/france/ile-de-france/paris/2026-03-21/data/listings.csv.gz"
+  },
+  {
+    "city": "Paris",
+    "slug": "paris",
+    "date": "2026-06-16",
+    "url": "https://data.insideairbnb.com/france/ile-de-france/paris/2026-06-16/data/listings.csv.gz"
+  },
+  {
+    "city": "Paris",
+    "slug": "paris",
+    "date": "2026-09-16",
+    "url": "https://data.insideairbnb.com/france/ile-de-france/paris/2026-09-16/data/listings.csv.gz"
+  },
+  {
+    "city": "Paris",
+    "slug": "paris",
+    "date": "2026-12-02",
+    "url": "https://data.insideairbnb.com/france/ile-de-france/paris/2026-12-02/data/listings.csv.gz"
+  },
+  {
+    "city": "Pays Basque",
+    "slug": "pays-basque",
+    "date": "2025-12-25",
+    "url": "https://data.insideairbnb.com/france/pyr%C3%A9n%C3%A9es-atlantiques/pays-basque/2025-12-25/data/listings.csv.gz"
+  },
+  {
+    "city": "Pays Basque",
+    "slug": "pays-basque",
+    "date": "2026-03-26",
+    "url": "https://data.insideairbnb.com/france/pyr%C3%A9n%C3%A9es-atlantiques/pays-basque/2026-03-26/data/listings.csv.gz"
+  },
+  {
+    "city": "Pays Basque",
+    "slug": "pays-basque",
+    "date": "2026-06-23",
+    "url": "https://data.insideairbnb.com/france/pyr%C3%A9n%C3%A9es-atlantiques/pays-basque/2026-06-23/data/listings.csv.gz"
+  },
+  {
+    "city": "Pays Basque",
+    "slug": "pays-basque",
+    "date": "2026-09-19",
+    "url": "https://data.insideairbnb.com/france/pyr%C3%A9n%C3%A9es-atlantiques/pays-basque/2026-09-19/data/listings.csv.gz"
+  },
+  {
+    "city": "Pays Basque",
+    "slug": "pays-basque",
+    "date": "2026-12-04",
+    "url": "https://data.insideairbnb.com/france/pyr%C3%A9n%C3%A9es-atlantiques/pays-basque/2026-12-04/data/listings.csv.gz"
+  }
+]

@@ -9,7 +9,7 @@ from sklearn.dummy import DummyRegressor
 from sklearn.linear_model import LinearRegression
 from sklearn.ensemble import RandomForestRegressor, HistGradientBoostingRegressor
 from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
-from sklearn.model_selection import train_test_split
+from sklearn.model_selection import GroupShuffleSplit
 from sklearn.pipeline import Pipeline
 from src.preprocessing import ROOT, FEATURES, TARGET, NUM, CAT, preprocessor, prepare, load_clean
 SEED = 42
@@ -23,7 +23,7 @@ def candidates():
         "Baseline médiane": Pipeline([("prep", preprocessor(simple=True)), ("model", DummyRegressor(strategy="median"))]),
         "Linéaire simple": Pipeline([("prep", preprocessor(simple=True)), ("model", LinearRegression())]),
         "Linéaire multiple": Pipeline([("prep", preprocessor()), ("model", LinearRegression())]),
-        "Random Forest": Pipeline([("prep", preprocessor(dense=True)),
+        "Random Forest": Pipeline([("prep", preprocessor(dense=False)),
                                     ("model", RandomForestRegressor(n_estimators=90, max_depth=17, min_samples_leaf=8,
                                                                    max_features=.8, n_jobs=2, random_state=SEED))]),
         "Gradient Boosting": Pipeline([("prep", preprocessor(dense=True)),
@@ -33,8 +33,13 @@ def candidates():
     }
 
 def split(df):
-    trainval, test = train_test_split(df, test_size=.2, stratify=df.city, random_state=SEED)
-    train, val = train_test_split(trainval, test_size=.25, stratify=trainval.city, random_state=SEED)
+    # L'identifiant anonymisé est utilisé seulement pour la séparation, jamais comme feature.
+    splitter = GroupShuffleSplit(n_splits=1, test_size=.2, random_state=SEED)
+    a, b = next(splitter.split(df,groups=df.listing_group))
+    trainval, test = df.iloc[a], df.iloc[b]
+    splitter = GroupShuffleSplit(n_splits=1, test_size=.25, random_state=SEED)
+    a, b = next(splitter.split(trainval,groups=trainval.listing_group))
+    train, val = trainval.iloc[a], trainval.iloc[b]
     return train, val, test
 
 def predict_nonnegative(model, x):
@@ -67,7 +72,7 @@ def train(df):
               "sklearn_version":sklearn.__version__}
     metrics = {"model":best_name,"n_total":len(df),"n_train":len(trainset),"n_validation":len(val),"n_test":len(test),
                "validation":leaderboard.to_dict("records"),"test":scores(test.price,prediction),"by_city":city_scores,
-               "sklearn_version":sklearn.__version__,"seed":SEED}
+               "sklearn_version":sklearn.__version__,"seed":SEED,"split_method":"GroupShuffleSplit par identifiant de logement"}
     (ROOT/"models").mkdir(exist_ok=True)
     (ROOT/"reports").mkdir(exist_ok=True)
     joblib.dump(bundle, ROOT/"models/best_model.joblib", compress=3)

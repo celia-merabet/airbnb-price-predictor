@@ -20,7 +20,7 @@ st.markdown("""
 .result {padding:22px; background:#e4f3ef; color:#12362f; border-radius:14px;}
 .result strong {font-size:2.8rem; color:#087c64;}
 </style>
-<div class="hero"><h1>Nuit juste</h1><p>Estimation du coût d'une nuit Airbnb à Paris ou Lyon, par Machine Learning.</p></div>
+<div class="hero"><h1>Nuit juste</h1><p>Estimation du coût d'une nuit Airbnb à Bordeaux, Lyon, Paris et au Pays Basque, par Machine Learning.</p></div>
 """,unsafe_allow_html=True)
 
 @st.cache_resource
@@ -38,6 +38,8 @@ def property_options():
 
 try:
     bundle, metrics = model(), report()
+    if set(bundle["options"]) != {"Bordeaux","Lyon","Paris","Pays Basque"}:
+        raise ValueError("Ancien modèle Paris/Lyon : réentraîner avec python -m src.train")
 except Exception as error:
     st.error("Le modèle ou les métriques sont absents/incompatibles. Lancez python -m src.train depuis la racine du projet.")
     st.caption(str(error))
@@ -45,7 +47,7 @@ except Exception as error:
 
 st.sidebar.header("Nuit juste")
 page = st.sidebar.radio("Navigation",["Estimer un prix","Performances du modèle","Données et méthode"])
-st.sidebar.caption("Projet pédagogique indépendant d'Airbnb · Inside Airbnb, septembre 2026")
+st.sidebar.caption("Projet pédagogique indépendant d'Airbnb · Inside Airbnb, archives de décembre 2025 à décembre 2026")
 
 if page == "Estimer un prix":
     left,right=st.columns([1.45,1])
@@ -103,9 +105,9 @@ elif page == "Performances du modèle":
     st.image(str(ROOT/"reports/figures/actual_vs_predicted.png"),caption="Valeurs réelles contre prédictions sur test")
 else:
     st.subheader("Données d'entraînement")
-    st.markdown("Source : [Inside Airbnb](https://insideairbnb.com/get-the-data/), Paris 16/09/2026, Lyon 17/09/2026. \nPrix en devise locale : l'export affiche le symbole dollar, mais les annonces françaises sont en euros.")
+    st.markdown("Source : [Inside Airbnb](https://insideairbnb.com/get-the-data/), 20 archives publiques couvrant quatre destinations, de décembre 2025 à décembre 2026. L'entraînement utilise les dates depuis mars 2026 pour conserver une cible comparable. \nPrix en devise locale : l'export affiche le symbole dollar, mais les annonces françaises sont en euros.")
     audit=json.loads((ROOT/"reports/cleaning.json").read_text())
     st.dataframe(pd.DataFrame(audit).T,width="stretch")
     st.image(str(ROOT/"reports/figures/price_distribution.png"))
-    st.markdown("**Méthode :** suppression des identifiants en double, exclusion des prix absents et hors 20–1 000 €, puis imputation et encodage appris sur l'entraînement. Séparation 60/20/20 stratifiée par ville. Sélection sur MAE de validation puis réentraînement et test final.")
-    st.warning("Limites : beaucoup de prix absents, peu d'annonces de Lyon, pas de variable de saison ou d'événement, prix de séjour et non revenu net. Les résultats ne prouvent pas de causalité.")
+    st.markdown("**Méthode :** suppression des identifiants en double, exclusion des prix absents et hors 20–1 000 €, puis imputation et encodage appris sur l'entraînement. Séparation 60/20/20 environ par groupes de logements (pas de même annonce entre jeux). Sélection sur MAE de validation puis réentraînement et test final.")
+    st.warning("Limites : beaucoup de prix absents, déséquilibre entre destinations, pas de variable de saison ou d'événement, prix de séjour et non revenu net. Les résultats ne prouvent pas de causalité.")

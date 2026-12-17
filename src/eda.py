@@ -9,13 +9,14 @@ from src.preprocessing import ROOT, load_clean, NUM
 OUT=ROOT/"reports/figures"
 OUT.mkdir(parents=True,exist_ok=True)
 plt.rcParams.update({"font.size":11,"axes.spines.top":False,"axes.spines.right":False,"figure.facecolor":"white","axes.facecolor":"white"})
-COLORS={"Paris":"#0E766D","Lyon":"#DB8052"}
+COLORS={"Paris":"#0E766D","Lyon":"#DB8052","Bordeaux":"#5865A8","Pays Basque":"#A44670"}
 def save(fig,name):
     fig.tight_layout(); fig.savefig(OUT/f"{name}.png",dpi=150,bbox_inches="tight"); plt.close(fig)
 def main():
     df=load_clean()
     summary=df.groupby("city").price.agg(["count","mean","median","std","min","max"]).round(2)
     summary.to_csv(ROOT/"reports/city_summary.csv")
+    df.groupby(["city","snapshot_date"]).price.agg(["count","median","mean"]).round(2).to_csv(ROOT/"reports/city_date_summary.csv")
     df.isna().sum().to_csv(ROOT/"reports/missing_values.csv",header=["missing"])
     fig,ax=plt.subplots(figsize=(8,4))
     for city,group in df.groupby("city"):
