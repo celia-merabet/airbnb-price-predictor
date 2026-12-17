@@ -141,7 +141,7 @@ git init
 git add .
 git commit -m "Projet IA ML estimation prix Airbnb"
 git branch -M main
-git remote add origin https://github.com/VOTRE-COMPTE/airbnb-price-predictor.git
+git remote add origin https://github.com/celia-merabet/airbnb-price-predictor
 git push -u origin main
 ```
 
